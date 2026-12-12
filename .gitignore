@@ -1,0 +1,8 @@
+.env
+__pycache__/
+.venv/
+state/
+results_*.json
+*.key
+*.db
+*.tar
