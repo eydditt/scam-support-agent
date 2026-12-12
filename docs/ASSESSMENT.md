@@ -16,7 +16,7 @@ The grading rubric totals 100 marks. The learner should be able to explain the i
 | J. AI harness | 4 | Structured optional local model, validation, retry, confidence gate and token counters. Three local probes documented. | A reliable calibrated classifier meeting the investigation target |
 | K. Evaluation | 6 | Original local tests, both live practice reruns, language breakdown and improvement plan | Labelled per-group and per-language false positives and error analysis |
 | L. Cost | 2 | Offline path uses zero billable model tokens. Annex A9 figures and comparison formula are recorded. | Measured configured-model tokens per case and cited cost for 20,000 cases/month |
-| M. Demo and viva | 2 | Recorded official simulator UI and verified a captioned MP4 under 3 minutes and 10 MB | GitHub embedding, lecturer-only hidden run and viva |
+| M. Demo and viva | 2 | Recorded the official simulator UI, verified a captioned MP4 under 3 minutes and 10 MB, and confirmed playback in the public README while signed out | Lecturer-only hidden run and viva |
 
 ## Measured evidence
 
