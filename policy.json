@@ -1,0 +1,65 @@
+{
+  "version": "1.0",
+  "approved_by": "Chief Compliance Officer (fictional baseline in URS)",
+  "history": [],
+  "rules": {
+    "hold_threshold": 0.85,
+    "min_confidence": 0.7,
+    "solo_confidence": 0.85,
+    "hold_amount": 500,
+    "hold_hours": 24,
+    "hold_daily_count": 3,
+    "hold_daily_total": 1000,
+    "case_action_limit": 5,
+    "max_turns": 30,
+    "emergency_hold_amount": 1000,
+    "emergency_wait_minutes": 5,
+    "bands": {
+      "low_max": 2,
+      "medium_max": 5
+    },
+    "tiers": [
+      100,
+      1000,
+      5000
+    ],
+    "matrix": [
+      [
+        "",
+        "P3",
+        "P2"
+      ],
+      [
+        "",
+        "P3",
+        "P1"
+      ],
+      [
+        "P3",
+        "P2",
+        "P1"
+      ],
+      [
+        "P2",
+        "P1",
+        "P1"
+      ]
+    ],
+    "promotion": {
+      "sample": 200,
+      "agreement": 0.95,
+      "demotion_sample": 100,
+      "max_error": 0.03
+    },
+    "weights": {
+      "sent": 2,
+      "new_account": 1,
+      "new_payee": 1,
+      "device_change": 1,
+      "impersonation": 2,
+      "pressure": 1,
+      "repeat_victim": 1,
+      "mule_indicator": 2
+    }
+  }
+}

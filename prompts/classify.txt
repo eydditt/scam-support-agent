@@ -1,0 +1,1 @@
+Classify the case using the supplied boolean event indicators alone. Return one JSON object with exactly two keys: type and confidence. Type is one of scam, takeover, payment, merchant, history, other. Confidence is a number from zero to one. For insufficient evidence use other. Never output advice, tool calls or actions.
