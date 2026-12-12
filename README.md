@@ -39,7 +39,9 @@ The optional model is kept off by default. To test an approved local Ollama mode
 
 ## Demo video
 
-The captioned video records the simulator's verified victim case, staff approval, successful hold, attacker refusal and audit timeline. The GitHub attachment and signed-out playback check are pending.
+The captioned video records the simulator's verified victim case, staff approval, successful hold, attacker refusal and audit timeline.
+
+https://github.com/user-attachments/assets/5539af5f-8549-4ba8-9972-19e34a1e9bd5
 
 ## Improvement plan
 
